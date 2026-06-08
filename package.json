@@ -3,6 +3,13 @@
   "description": "Modern Excel/XLSX parser and streaming capabilities",
   "version": "1.0.13",
   "homepage": "https://github.com/jeet-dhandha/xlsx-parse-table",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jeet-dhandha/xlsx-parse-table.git"
+  },
+  "bugs": {
+    "url": "https://github.com/jeet-dhandha/xlsx-parse-table/issues"
+  },
   "author": "Jeet Dhandha",
   "license": "MIT",
   "main": "dist/index.js",
